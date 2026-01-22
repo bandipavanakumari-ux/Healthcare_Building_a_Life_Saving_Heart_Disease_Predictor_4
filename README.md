@@ -1,4 +1,4 @@
-# ❤️ Heart Disease Prediction | End-to-End Classification Project
+#  Heart Disease Prediction | End-to-End Classification Project
 
 ## 📌 Project Overview
 This project focuses on building and evaluating multiple machine learning classification models to predict the presence of heart disease based on clinical and demographic features. The goal is to demonstrate a complete ML workflow applied to a real-world healthcare dataset.
